@@ -1,0 +1,2 @@
+DATABASE = "meals.db"
+FERNET_KEY = "6ZkC7kZR6fxzHCzCDozTx3PwYk03BiEi84f_902GVfg="
